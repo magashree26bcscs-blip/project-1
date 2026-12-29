@@ -20,7 +20,7 @@ STANDING RULES - apply to every step below:
       Commit these files?  Suggested: feat(ui): add dashboard screen
   Then wait for my reply. "yes" accepts the suggestion; any other text replaces it; "no" skips
   this checkpoint. Never stage, commit or push without my reply.
-- Every commit goes through the commit agent (skill commit-progression-changelog-builder):
+- Every commit goes through the commit skill (`commit`):
   primary commit with my message, then a separate docs(changelog): record progression for <hash>
   commit, then push to origin. That is 2 commits per checkpoint; do not skip the changelog commit.
 - SCREENSHOT (Chrome): the app runs as `flutter run -d chrome --web-port=8080`. Keep Chrome
@@ -47,7 +47,7 @@ STEP 1 - Audit the template and take a baseline commit
   2. Check tools: flutter --version, git --version, python --version, adb devices,
      and whether OpenCode is configured. Report a PASS / MISSING table.
   3. Check the agent wiring exists:
-       setup/.agents/skills/commit-progression-changelog-builder/SKILL.md
+       .github/skills/commit/SKILL.md
        setup/AGENTS.md   setup/COMMIT_COMMAND.md   opencode.json
        setup/keylogger/Windows/logs/.gitkeep
   4. Check git: branch, remote origin, staged files, uncommitted changes.
