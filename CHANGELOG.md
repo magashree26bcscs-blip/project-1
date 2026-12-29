@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [2a9d171] - 2026-12-29 12:28:04 IST
+
+- **Progression**: `c5e422d` --> `2a9d171`
+- **Old Commit Hash**: `c5e422d`
+- **New Commit Hash**: `2a9d171`
+- **Timestamp (IST)**: `2026-12-29 12:28:04 IST`
+- **Commit Message**: `add classly app project files`
+
+### Progression Summary
+Added the Copilot commit skill and its changelog helper script.
+Rewired OpenCode to discover the GitHub skill and updated the commit command documentation.
+Removed the old setup skill copy and updated template, README, and keylogger guidance.
+Updated the keylogger executable and staged project configuration files for the Classly app project.
+
+### Keylogger Report
+The latest log is 2026-12-29__12-02-23.log from a Visual Studio Code window.
+Reconstructed text shows a short corrected typing sequence with no clear file-edit evidence.
+The log does not show the commit message or the staged skill and configuration changes.
+The keylogger evidence is therefore weak and cannot confirm the commit contents.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
